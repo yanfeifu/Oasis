@@ -1,0 +1,472 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0597C4A362C666DFF1D42B25 /* FitnessPopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF6E7D549ED8BF6050797AF4 /* FitnessPopoverView.swift */; };
+		0CB2BA840CC2DB8E86EECAD8 /* CardioRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14EA290D5DFD0D81D7936DC3 /* CardioRecord.swift */; };
+		206A4B582AEFDB8C8C211722 /* CardioFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B833500802DE36C0309AA593 /* CardioFormView.swift */; };
+		30117D9274BBE618859A9F25 /* QuickRecordViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ED0B5FF2E00FE6CDB7B1A91 /* QuickRecordViewModel.swift */; };
+		3FB9365F1B7479594DFE6D10 /* DetailWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE4539702B151BA613EAE066 /* DetailWindowController.swift */; };
+		64B6646AB64D30F7FAE09C06 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4E6FBB88C76341D5E36D701 /* StatsView.swift */; };
+		67017763FD23E7F1F8072FF5 /* DetailWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE4F03DFF5F7AF1FF0091794 /* DetailWindowView.swift */; };
+		68689B1FC6D092693213C893 /* View+Format.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0FA87F2A3430C4AD4FA3184 /* View+Format.swift */; };
+		6DA6DCFBDAC8C0EBCF511512 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30AE929712A669D8E7125476 /* HistoryView.swift */; };
+		7175B85E2FD5187B2FE8D468 /* StrengthRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23A992A70D6CE61353875A18 /* StrengthRecord.swift */; };
+		7EA5DB42DE2ACBA241C01A68 /* StatusBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 013455B68E6BF62DEB4CA0FA /* StatusBarController.swift */; };
+		7EE61F658FA17E17722252A4 /* HistoryRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AAA3A9A34FD9E143D09BC98 /* HistoryRowView.swift */; };
+		8A3D72D0EECF6229F4C458E3 /* StrengthFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5538DD8A7ACE1913C417844E /* StrengthFormView.swift */; };
+		8A7A628476033CFC1D3C4F6C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 909F489E7C24CB6645395900 /* Assets.xcassets */; };
+		8D87AD41BCFA61380AA4952D /* StatsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19A82A3879ABD93F23FFF8FC /* StatsViewModel.swift */; };
+		914721FEEFC964B7FDE218CE /* OasisApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E3B874AEDD9311203C7C13 /* OasisApp.swift */; };
+		A6BA1418B0F971115E400429 /* FitnessStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BC317A08A0F1CC25F4BBBA4 /* FitnessStore.swift */; };
+		AF1CB639FA9C0077CFAB72DA /* BodyMetricFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E73C96386A7495126E3FDAF3 /* BodyMetricFormView.swift */; };
+		CB2CDC874CD8663F738D6020 /* HistoryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D82480B51D306BF89B82E5D /* HistoryViewModel.swift */; };
+		CD5475188F516AEBDF2292F6 /* QuickRecordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB4B01931802CBC204F881D5 /* QuickRecordView.swift */; };
+		D29F61B71419AAE9A870A11A /* RecordTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C735F6B0AD172249CE3F7F5 /* RecordTypes.swift */; };
+		E2D7D6EF4C1ECDB370BBE22F /* Date+Format.swift in Sources */ = {isa = PBXBuildFile; fileRef = F15A197F290BD3BA1FC63F84 /* Date+Format.swift */; };
+		E31BF461F125E8C9BC5C5456 /* BodyMetric.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBC35E2F35776FD6109EA53C /* BodyMetric.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		013455B68E6BF62DEB4CA0FA /* StatusBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarController.swift; sourceTree = "<group>"; };
+		07A0AB80CE1E8D2ED3794069 /* Oasis.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Oasis.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		14EA290D5DFD0D81D7936DC3 /* CardioRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardioRecord.swift; sourceTree = "<group>"; };
+		19A82A3879ABD93F23FFF8FC /* StatsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsViewModel.swift; sourceTree = "<group>"; };
+		23A992A70D6CE61353875A18 /* StrengthRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrengthRecord.swift; sourceTree = "<group>"; };
+		30AE929712A669D8E7125476 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		3AAA3A9A34FD9E143D09BC98 /* HistoryRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryRowView.swift; sourceTree = "<group>"; };
+		3C735F6B0AD172249CE3F7F5 /* RecordTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordTypes.swift; sourceTree = "<group>"; };
+		3ED0B5FF2E00FE6CDB7B1A91 /* QuickRecordViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickRecordViewModel.swift; sourceTree = "<group>"; };
+		51E3B874AEDD9311203C7C13 /* OasisApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OasisApp.swift; sourceTree = "<group>"; };
+		5538DD8A7ACE1913C417844E /* StrengthFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrengthFormView.swift; sourceTree = "<group>"; };
+		6D82480B51D306BF89B82E5D /* HistoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryViewModel.swift; sourceTree = "<group>"; };
+		7BC317A08A0F1CC25F4BBBA4 /* FitnessStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessStore.swift; sourceTree = "<group>"; };
+		909F489E7C24CB6645395900 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B833500802DE36C0309AA593 /* CardioFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardioFormView.swift; sourceTree = "<group>"; };
+		C04433DF90F045208C24489B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C0FA87F2A3430C4AD4FA3184 /* View+Format.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+Format.swift"; sourceTree = "<group>"; };
+		C4E6FBB88C76341D5E36D701 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		CE4539702B151BA613EAE066 /* DetailWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailWindowController.swift; sourceTree = "<group>"; };
+		DB4B01931802CBC204F881D5 /* QuickRecordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickRecordView.swift; sourceTree = "<group>"; };
+		DBC35E2F35776FD6109EA53C /* BodyMetric.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMetric.swift; sourceTree = "<group>"; };
+		DE4F03DFF5F7AF1FF0091794 /* DetailWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailWindowView.swift; sourceTree = "<group>"; };
+		E444060867A42BACC4442B1E /* Oasis.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Oasis.entitlements; sourceTree = "<group>"; };
+		E73C96386A7495126E3FDAF3 /* BodyMetricFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMetricFormView.swift; sourceTree = "<group>"; };
+		EF6E7D549ED8BF6050797AF4 /* FitnessPopoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessPopoverView.swift; sourceTree = "<group>"; };
+		F15A197F290BD3BA1FC63F84 /* Date+Format.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Format.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		02D16A9889AEC4DBE3496869 /* Window */ = {
+			isa = PBXGroup;
+			children = (
+				CE4539702B151BA613EAE066 /* DetailWindowController.swift */,
+				DE4F03DFF5F7AF1FF0091794 /* DetailWindowView.swift */,
+			);
+			path = Window;
+			sourceTree = "<group>";
+		};
+		142A03A2DB64A0DFC5C8E2EA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				909F489E7C24CB6645395900 /* Assets.xcassets */,
+				C04433DF90F045208C24489B /* Info.plist */,
+				E444060867A42BACC4442B1E /* Oasis.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		34EA01BDCAEB82D33429A2CA /* Util */ = {
+			isa = PBXGroup;
+			children = (
+				F15A197F290BD3BA1FC63F84 /* Date+Format.swift */,
+				C0FA87F2A3430C4AD4FA3184 /* View+Format.swift */,
+			);
+			path = Util;
+			sourceTree = "<group>";
+		};
+		44CA2FCD94585B10C1FDB7F6 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				51E3B874AEDD9311203C7C13 /* OasisApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		4C6E43962BC7901C1D703695 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				07A0AB80CE1E8D2ED3794069 /* Oasis.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5197CBC8CC2310D28D34C836 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				5D90E2D838BF961A059543AD /* Popover */,
+				EDFDB5E6F728E59146F6E4AB /* StatusBar */,
+				02D16A9889AEC4DBE3496869 /* Window */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		5D90E2D838BF961A059543AD /* Popover */ = {
+			isa = PBXGroup;
+			children = (
+				E73C96386A7495126E3FDAF3 /* BodyMetricFormView.swift */,
+				B833500802DE36C0309AA593 /* CardioFormView.swift */,
+				EF6E7D549ED8BF6050797AF4 /* FitnessPopoverView.swift */,
+				3AAA3A9A34FD9E143D09BC98 /* HistoryRowView.swift */,
+				30AE929712A669D8E7125476 /* HistoryView.swift */,
+				DB4B01931802CBC204F881D5 /* QuickRecordView.swift */,
+				C4E6FBB88C76341D5E36D701 /* StatsView.swift */,
+				5538DD8A7ACE1913C417844E /* StrengthFormView.swift */,
+			);
+			path = Popover;
+			sourceTree = "<group>";
+		};
+		7F93B5FA7713CF66E90D2D52 /* Oasis */ = {
+			isa = PBXGroup;
+			children = (
+				44CA2FCD94585B10C1FDB7F6 /* App */,
+				D1739CF230825504FFC9413F /* Model */,
+				142A03A2DB64A0DFC5C8E2EA /* Resources */,
+				34EA01BDCAEB82D33429A2CA /* Util */,
+				5197CBC8CC2310D28D34C836 /* View */,
+				96F72BC4A494F1BC94717914 /* ViewModel */,
+			);
+			path = Oasis;
+			sourceTree = "<group>";
+		};
+		96F72BC4A494F1BC94717914 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				6D82480B51D306BF89B82E5D /* HistoryViewModel.swift */,
+				3ED0B5FF2E00FE6CDB7B1A91 /* QuickRecordViewModel.swift */,
+				19A82A3879ABD93F23FFF8FC /* StatsViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		A3035C8A7463B680839177D8 = {
+			isa = PBXGroup;
+			children = (
+				7F93B5FA7713CF66E90D2D52 /* Oasis */,
+				4C6E43962BC7901C1D703695 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D1739CF230825504FFC9413F /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				DBC35E2F35776FD6109EA53C /* BodyMetric.swift */,
+				14EA290D5DFD0D81D7936DC3 /* CardioRecord.swift */,
+				7BC317A08A0F1CC25F4BBBA4 /* FitnessStore.swift */,
+				3C735F6B0AD172249CE3F7F5 /* RecordTypes.swift */,
+				23A992A70D6CE61353875A18 /* StrengthRecord.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		EDFDB5E6F728E59146F6E4AB /* StatusBar */ = {
+			isa = PBXGroup;
+			children = (
+				013455B68E6BF62DEB4CA0FA /* StatusBarController.swift */,
+			);
+			path = StatusBar;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		371377AA162645D11A52E569 /* Oasis */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 96BE059A8C69F5B0FE2F4E28 /* Build configuration list for PBXNativeTarget "Oasis" */;
+			buildPhases = (
+				6299BEEA4194A0779F764223 /* Sources */,
+				0DAF18D120FE1373BBB0FF1F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Oasis;
+			packageProductDependencies = (
+			);
+			productName = Oasis;
+			productReference = 07A0AB80CE1E8D2ED3794069 /* Oasis.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B3B4E7B5C9FA7BD072882F60 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					371377AA162645D11A52E569 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 3C2EFFFD580B9B9D1324FE9D /* Build configuration list for PBXProject "Oasis" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A3035C8A7463B680839177D8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4C6E43962BC7901C1D703695 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				371377AA162645D11A52E569 /* Oasis */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0DAF18D120FE1373BBB0FF1F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A7A628476033CFC1D3C4F6C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6299BEEA4194A0779F764223 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E31BF461F125E8C9BC5C5456 /* BodyMetric.swift in Sources */,
+				AF1CB639FA9C0077CFAB72DA /* BodyMetricFormView.swift in Sources */,
+				206A4B582AEFDB8C8C211722 /* CardioFormView.swift in Sources */,
+				0CB2BA840CC2DB8E86EECAD8 /* CardioRecord.swift in Sources */,
+				E2D7D6EF4C1ECDB370BBE22F /* Date+Format.swift in Sources */,
+				3FB9365F1B7479594DFE6D10 /* DetailWindowController.swift in Sources */,
+				67017763FD23E7F1F8072FF5 /* DetailWindowView.swift in Sources */,
+				0597C4A362C666DFF1D42B25 /* FitnessPopoverView.swift in Sources */,
+				A6BA1418B0F971115E400429 /* FitnessStore.swift in Sources */,
+				7EE61F658FA17E17722252A4 /* HistoryRowView.swift in Sources */,
+				6DA6DCFBDAC8C0EBCF511512 /* HistoryView.swift in Sources */,
+				CB2CDC874CD8663F738D6020 /* HistoryViewModel.swift in Sources */,
+				914721FEEFC964B7FDE218CE /* OasisApp.swift in Sources */,
+				CD5475188F516AEBDF2292F6 /* QuickRecordView.swift in Sources */,
+				30117D9274BBE618859A9F25 /* QuickRecordViewModel.swift in Sources */,
+				D29F61B71419AAE9A870A11A /* RecordTypes.swift in Sources */,
+				64B6646AB64D30F7FAE09C06 /* StatsView.swift in Sources */,
+				8D87AD41BCFA61380AA4952D /* StatsViewModel.swift in Sources */,
+				7EA5DB42DE2ACBA241C01A68 /* StatusBarController.swift in Sources */,
+				8A3D72D0EECF6229F4C458E3 /* StrengthFormView.swift in Sources */,
+				7175B85E2FD5187B2FE8D468 /* StrengthRecord.swift in Sources */,
+				68689B1FC6D092693213C893 /* View+Format.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4906285708771819C704350A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		895184DD3C7812E54FBE89C2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Oasis/Resources/Oasis.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Oasis/Resources/Info.plist;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSAccessibilityUsageDescription = "";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.oasis.app;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		C1CC9701B40DEF808339C930 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FEFC884FECDE6D5614EFA83C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Oasis/Resources/Oasis.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Oasis/Resources/Info.plist;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSAccessibilityUsageDescription = "";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.oasis.app;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3C2EFFFD580B9B9D1324FE9D /* Build configuration list for PBXProject "Oasis" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C1CC9701B40DEF808339C930 /* Debug */,
+				4906285708771819C704350A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		96BE059A8C69F5B0FE2F4E28 /* Build configuration list for PBXNativeTarget "Oasis" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FEFC884FECDE6D5614EFA83C /* Debug */,
+				895184DD3C7812E54FBE89C2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B3B4E7B5C9FA7BD072882F60 /* Project object */;
+}
